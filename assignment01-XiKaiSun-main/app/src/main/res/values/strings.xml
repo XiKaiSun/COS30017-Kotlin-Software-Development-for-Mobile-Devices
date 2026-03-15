@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Gymnastics App</string>
+    <string name="gymnastics_app">Gymnastics App</string>
+    
+    <!-- Dynamic text formats -->
+    <string name="score_format">Score: </string>
+    <string name="element_format">Element: </string>
+    
+    <!-- Button labels -->
+    <string name="perform">Perform</string>
+    <string name="deduction">Deduction</string>
+    <string name="reset">Reset</string>
+    
+    <!-- Status messages -->
+    <string name="in_progress">In progress…</string>
+    <string name="deduction_taken">Deduction taken! Routine stopped.</string>
+    <string name="routine_complete">Great job! Routine completed!</string>
+    
+    <!-- Additional messages -->
+    <string name="cannot_deduct">Cannot deduct! complete first element</string>
+    <string name="routine_finished">Routine finished! only reset available</string>
+</resources>

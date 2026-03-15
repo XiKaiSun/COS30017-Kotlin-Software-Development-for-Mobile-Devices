@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- App Background Colors -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="primary_blue">#2196F3</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- Button Colors -->
+    <color name="button_perform">#4CAF50</color>
+    <color name="button_deduction">#FF9800</color>
+    <color name="button_reset">#757575</color>
+    
+    <!-- Score Display Colors -->
+    <color name="score_background">#2196F3</color>
+    <color name="score_text">#FFFFFF</color>
+    
+    <!-- Zone Colors for Score -->
+    <color name="low">#2196F3</color>        <!-- Blue for Elements 1-3 -->
+    <color name="medium">#4CAF50</color>  <!-- Green for Elements 4-7 -->
+    <color name="high">#FF5722</color>      <!-- Orange for Elements 8-10 -->
+</resources>

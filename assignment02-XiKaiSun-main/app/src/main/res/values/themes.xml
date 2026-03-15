@@ -1,0 +1,10 @@
+<resources>
+    <!-- Light Theme -->
+    <style name="Base.Theme.Assignment02" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#000000</item>
+    </style>
+
+    <style name="Theme.Assignment02" parent="Base.Theme.Assignment02" />
+</resources>

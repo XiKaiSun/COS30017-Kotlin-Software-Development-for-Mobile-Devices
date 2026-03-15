@@ -1,0 +1,8 @@
+<resources>
+    <!-- Dark Theme -->
+    <style name="Base.Theme.Assignment02" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#BB86FC</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+</resources>

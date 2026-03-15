@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">体操应用</string>
+    <string name="gymnastics_app">体操应用</string>
+
+    <!-- Dynamic text formats -->
+    <string name="score_format">得分：</string>
+    <string name="element_format">元素：</string>
+
+    <!-- Button labels -->
+    <string name="perform">执行</string>
+    <string name="deduction">扣分</string>
+    <string name="reset">重置</string>
+
+    <!-- Status messages -->
+    <string name="in_progress">进行中…</string>
+    <string name="deduction_taken">已扣分！例程停止。</string>
+    <string name="routine_complete">太棒了！完成！</string>
+
+    <!-- Additional messages -->
+    <string name="cannot_deduct">无法扣分! 请先完成第一个元素</string>
+    <string name="routine_finished">结束! 只能重置</string>
+</resources>

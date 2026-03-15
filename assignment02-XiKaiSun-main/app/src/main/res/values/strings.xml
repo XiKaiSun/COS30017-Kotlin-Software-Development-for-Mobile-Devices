@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Assignment02</string>
+    
+    <!-- Sort Options -->
+    <string-array name="sort_options">
+        <item>Sort by: Default</item>
+        <item>Sort by: Rating (High to Low)</item>
+        <item>Sort by: Year (Newest First)</item>
+        <item>Sort by: Cost (Low to High)</item>
+        <item>Sort by: KM (Low to High)</item>
+    </string-array>
+    
+    <!-- Main Activity -->
+    <string name="no_cars_available">No cars available</string>
+    <string name="model_prefix">Model: </string>
+    <string name="year_prefix">Year: </string>
+    <string name="current_km_prefix">Current km: </string>
+    <string name="daily_cost_format">Daily Cost: %d credits/day</string>
+    
+    <!-- Car Detail Activity -->
+    <string name="available_credits">Available Credits: </string>
+    <string name="total_cost_format">Total Cost: %d credits</string>
+    <string name="daily_cost_credits">Daily Cost: %d credits</string>
+    <string name="car_details_format">Model: %s | Year: %d | %d km</string>
+    
+    <!-- Error Messages -->
+    <string name="error_no_car_data">Error: No car data received</string>
+    <string name="error_invalid_days">Error: Invalid number of days</string>
+    <string name="error_insufficient_credits">Error: Insufficient credits for this rental</string>
+    <string name="error_car_already_rented">Error: Current car is already rented</string>
+    <string name="error_exceeds_max_credits">Error: Rental exceeds maximum allowed credits</string>
+    <string name="error_days_range">Please enter number between 1 - 7</string>
+    
+    <!-- Success Messages -->
+    <string name="rental_successful">Rental successful!</string>
+    <string name="cancel_successful">Cancel successful!</string>
+    
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="rental_detail">Rental Detail</string>
+    <string name="search_cars">Search cars...</string>
+    <string name="change_model">Dark Mode</string>
+    <string name="search">Search</string>
+    <string name="favorites">⭐ Favorites</string>
+    <string name="car_image">Car Image</string>
+    <string name="lovesign">♡</string>
+    <string name="none">none</string>
+    <string name="buttonRent">RENT</string>
+    <string name="buttonNext">NEXT</string>
+</resources>

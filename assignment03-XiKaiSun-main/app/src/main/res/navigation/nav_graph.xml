@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.assignment03.ui.main.MainFragment"
+        android:label="My Workouts">
+
+        <action
+            android:id="@+id/action_main_to_add"
+            app:destination="@id/addEditFragment" />
+
+        <action
+            android:id="@+id/action_main_to_detail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditFragment"
+        android:name="com.example.assignment03.ui.addedit.AddEditFragment"
+        android:label="Add Workout">
+
+        <argument
+            android:name="workoutId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.assignment03.ui.detail.DetailFragment"
+        android:label="Workout Details">
+
+        <action
+            android:id="@+id/action_detail_to_edit"
+            app:destination="@id/addEditFragment" />
+    </fragment>
+
+</navigation>

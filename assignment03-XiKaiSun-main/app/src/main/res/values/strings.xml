@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">assignment03</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="no_workout_records_yet">No workout records yet</string>
+    <string name="tap_the_button_to_start_adding">Tap the + button to start adding</string>
+    <string name="add_workout_record">Add workout record</string>
+    <string name="date_and_time">📅 Date and Time</string>
+    <string name="duration">⏱️ Duration</string>
+    <string name="training_details">💪 Training Details</string>
+    <string name="calories">🔥 Calories</string>
+    <string name="notes">📝 Notes</string>
+    <string name="category">🏷️ Category</string>
+    <string name="exercise_type">Exercise Type *</string>
+    <string name="exercise_category">Exercise Category *</string>
+    <string name="cardio">🏃 Cardio</string>
+    <string name="strength">🏋️ Strength</string>
+    <string name="flexibility">🧘 Flexibility</string>
+    <string name="date_and_time_extra">Date and Time *</string>
+    <string name="duration_minutes">Duration (minutes) *</string>
+    <string name="for_strength_training_only_optional">For Strength Training Only (Optional)</string>
+    <string name="sets">Sets</string>
+    <string name="repetitions_per_set">Repetitions per Set</string>
+    <string name="weight">Weight</string>
+    <string name="calories_optional">Calories (optional)</string>
+    <string name="notes_optional">Notes (optional)</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+</resources>
